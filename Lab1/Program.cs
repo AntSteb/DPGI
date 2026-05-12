@@ -6,5 +6,5 @@ public class Program
     ///   Entry point of the program.
     /// </summary>
     /// <param name="args"></param>
-    public static void Main(string[] args) => Console.WriteLine("Hello, World!");
+    public static void Main(string[] args) => Writer.Say("Hello world");
 }
